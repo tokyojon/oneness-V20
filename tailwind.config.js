@@ -1,0 +1,73 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "on-surface": "#1a1c1a",
+        "surface-dim": "#dbdad7",
+        "outline": "#7f766b",
+        "on-error": "#ffffff",
+        "on-background": "#1a1c1a",
+        "primary-fixed": "#fbdeb9",
+        "secondary-container": "#f0e0ce",
+        "on-tertiary-fixed-variant": "#3c475a",
+        "tertiary": "#535f72",
+        "on-tertiary-container": "#414d5f",
+        "surface-tint": "#705b3e",
+        "on-secondary-fixed-variant": "#4f4538",
+        "inverse-on-surface": "#f2f1ee",
+        "surface-container-highest": "#e3e2e0",
+        "outline-variant": "#d0c5b8",
+        "primary-container": "#d4b996",
+        "surface-variant": "#e3e2e0",
+        "on-primary-container": "#5c492d",
+        "secondary-fixed": "#f0e0ce",
+        "error": "#ba1a1a",
+        "surface-bright": "#faf9f6",
+        "surface": "#faf9f6",
+        "error-container": "#ffdad6",
+        "inverse-primary": "#dec29f",
+        "on-primary-fixed-variant": "#564428",
+        "primary-fixed-dim": "#dec29f",
+        "primary": "#705b3e",
+        "on-primary-fixed": "#271903",
+        "on-primary": "#ffffff",
+        "surface-container-low": "#f4f3f1",
+        "on-tertiary": "#ffffff",
+        "on-secondary-fixed": "#221a0f",
+        "on-error-container": "#93000a",
+        "secondary-fixed-dim": "#d3c4b3",
+        "on-secondary-container": "#6e6354",
+        "tertiary-fixed": "#d7e3fa",
+        "tertiary-container": "#b2bed4",
+        "surface-container-high": "#e9e8e5",
+        "on-secondary": "#ffffff",
+        "inverse-surface": "#2f312f",
+        "tertiary-fixed-dim": "#bbc7dd",
+        "surface-container": "#efeeeb",
+        "secondary": "#685d4f",
+        "background": "#faf9f6",
+        "surface-container-lowest": "#ffffff",
+        "on-surface-variant": "#4d463c",
+        "on-tertiary-fixed": "#101c2c"
+      },
+      borderRadius: {
+        "DEFAULT": "1rem",
+        "lg": "2rem",
+        "xl": "3rem",
+        "full": "9999px"
+      },
+      fontFamily: {
+        "headline": ["Plus Jakarta Sans"],
+        "body": ["Inter"],
+        "label": ["Inter"]
+      }
+    },
+  },
+  plugins: [],
+}

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Sanctuary | Authentication</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e3e2e0",
+                        "secondary-fixed": "#f0e0ce",
+                        "primary-fixed": "#fbdeb9",
+                        "outline-variant": "#d0c5b8",
+                        "surface": "#faf9f6",
+                        "background": "#faf9f6",
+                        "inverse-on-surface": "#f2f1ee",
+                        "on-secondary-container": "#6e6354",
+                        "on-secondary-fixed-variant": "#4f4538",
+                        "on-surface-variant": "#4d463c",
+                        "on-surface": "#1a1c1a",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#3c475a",
+                        "tertiary-fixed": "#d7e3fa",
+                        "inverse-surface": "#2f312f",
+                        "surface-container-highest": "#e3e2e0",
+                        "surface-container": "#efeeeb",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#1a1c1a",
+                        "on-tertiary-fixed": "#101c2c",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#dec29f",
+                        "on-primary-fixed": "#271903",
+                        "surface-tint": "#705b3e",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#faf9f6",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#f0e0ce",
+                        "tertiary": "#535f72",
+                        "surface-dim": "#dbdad7",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#bbc7dd",
+                        "outline": "#7f766b",
+                        "primary-container": "#d4b996",
+                        "on-primary-fixed-variant": "#564428",
+                        "primary": "#705b3e",
+                        "primary-fixed-dim": "#dec29f",
+                        "surface-container-high": "#e9e8e5",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f4f3f1",
+                        "secondary-fixed-dim": "#d3c4b3",
+                        "on-secondary-fixed": "#221a0f",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#685d4f",
+                        "on-primary-container": "#5c492d",
+                        "tertiary-container": "#b2bed4",
+                        "on-tertiary-container": "#414d5f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(250, 249, 246, 0.7);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .ghost-border {
+            border: 1px solid rgba(208, 197, 184, 0.2);
+        }
+        .ambient-glow {
+            box-shadow: 0 20px 48px -12px rgba(26, 28, 26, 0.04);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased overflow-hidden">
+<main class="relative min-h-screen w-full flex overflow-hidden">
+<!-- Left Side: Editorial Image & Branding -->
+<section class="hidden lg:flex lg:w-1/2 relative items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Serene sanctuary" class="w-full h-full object-cover" data-alt="Dreamy landscape of a soft misty lake at dawn with golden sunlight filtering through trees and calm water reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4RATAE4Vxhq-7idhDPZBFqsThbhYulMjW8xonDwoWlmYozMNlolGE4u0qFtN8lymJOep__ezPV6h4qBOTVBHygQUbmuOvRWxh2hblymdcFwygsWTWGy0P-d1y1lxy_YOLXjZT2jfbNu7ylnsJ9axwOQ7TavckXxLnlbtBs7IzYiuHO8yFyt0-FLtGTqpIvddq-9e5SF39z6oWBkz2Z5KbUiwvLJCNG-VeJcEDpZag_B5D35njpWYtJVfe0L47eDmWQz70DkkMH5q2"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-tr from-surface via-transparent to-transparent opacity-40"></div>
+</div>
+<div class="relative z-10 p-16 max-w-xl text-left">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="spa">spa</span>
+<h1 class="text-3xl font-headline font-extrabold tracking-tighter text-on-surface">The Sanctuary</h1>
+</div>
+<h2 class="text-5xl font-headline font-bold leading-tight tracking-tight text-on-surface mb-6">
+                    静寂の中に、<br/>新しい自分を見つける。
+                </h2>
+<p class="text-lg text-on-surface-variant leading-relaxed opacity-80">
+                    Oneness Kingdomへようこそ。ここはあなたの心が安らぎ、再び繋がるための聖域です。
+                </p>
+</div>
+<!-- Decorative Element -->
+<div class="absolute bottom-12 left-16 z-10 flex items-center gap-4 text-xs tracking-widest uppercase text-on-surface-variant/60 font-medium">
+<span>Reflect</span>
+<span class="w-8 h-px bg-outline-variant"></span>
+<span>Reconnect</span>
+<span class="w-8 h-px bg-outline-variant"></span>
+<span>Restore</span>
+</div>
+</section>
+<!-- Right Side: Auth Forms -->
+<section class="w-full lg:w-1/2 flex items-center justify-center p-6 md:p-12 bg-surface-container-low lg:bg-surface">
+<!-- Mobile Background Overlay -->
+<div class="absolute inset-0 lg:hidden z-0">
+<img alt="Serene sanctuary mobile" class="w-full h-full object-cover opacity-20" data-alt="Dreamy landscape of a soft misty lake at dawn with golden sunlight filtering through trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOX2E9OeJPcF_EOgkebKdl8ah6cnEo2QTtBb0uXpvRrCSrDJgDxrnu7tXTxbCANF-SXhrXckc8bUHzvML8odogXyTiw_YRA_kmvU7zGZW7RYQF2iIiZTa1OkjkEoo70GiftlqKx8DFxKObq0IE8RqWHeNZVB3ke1t2KpzDT4qiX2MLpmgVqduds84nC1NxPdRmKpn9k3QRg7Fsz479ENroxiFWqXYb1SZYGZBcUmnTBaO7oOBRaZlBPlYosmXFjO0HuYYbIMMgVHr-"/>
+</div>
+<div class="relative z-10 w-full max-w-md">
+<!-- Back Link -->
+<div class="mb-10">
+<a class="inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors duration-300 group" href="#">
+<span class="material-symbols-outlined text-lg group-hover:-translate-x-1 transition-transform" data-icon="arrow_back">arrow_back</span>
+<span>トップページへ戻る</span>
+</a>
+</div>
+<!-- Form Container (Sign Up State) -->
+<!-- Note: The transition between Login/Signup is usually JS, but as per request for both states, I'm providing the Sign Up layout as the primary visual showcase of complexity -->
+<div class="glass-card ghost-border rounded-lg p-8 md:p-10 ambient-glow">
+<div class="mb-10 text-center">
+<h3 class="text-3xl font-headline font-bold text-on-surface mb-2">アカウント登録</h3>
+<p class="text-on-surface-variant">あなたの旅をここから始めましょう</p>
+</div>
+<form class="space-y-6">
+<!-- Name Field -->
+<div class="space-y-2">
+<label class="block text-sm font-medium text-on-surface-variant ml-1">お名前</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-xl" data-icon="person">person</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-lowest rounded-md border-none ring-1 ring-outline-variant/30 focus:ring-2 focus:ring-primary-fixed text-on-surface placeholder:text-outline-variant transition-all duration-300" placeholder="山田 太郎" type="text"/>
+</div>
+</div>
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="block text-sm font-medium text-on-surface-variant ml-1">メールアドレス</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-xl" data-icon="mail">mail</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-lowest rounded-md border-none ring-1 ring-outline-variant/30 focus:ring-2 focus:ring-primary-fixed text-on-surface placeholder:text-outline-variant transition-all duration-300" placeholder="name@example.com" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<label class="block text-sm font-medium text-on-surface-variant ml-1">パスワード</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-xl" data-icon="lock">lock</span>
+<input class="w-full pl-12 pr-12 py-4 bg-surface-container-lowest rounded-md border-none ring-1 ring-outline-variant/30 focus:ring-2 focus:ring-primary-fixed text-on-surface placeholder:text-outline-variant transition-all duration-300" placeholder="••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<!-- Terms Checkbox -->
+<div class="flex items-start gap-3 py-2">
+<div class="pt-0.5">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary-container transition-all cursor-pointer" id="terms" type="checkbox"/>
+</div>
+<label class="text-sm text-on-surface-variant leading-relaxed cursor-pointer select-none" for="terms">
+                                私は18歳以上であり、<a class="text-primary hover:underline" href="#">利用規約</a>に同意します
+                            </label>
+</div>
+<!-- Submit Button -->
+<button class="w-full bg-primary text-on-primary py-4 px-6 rounded-xl font-semibold shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-400 ease-in-out flex items-center justify-center gap-2" type="submit">
+<span>登録を完了する</span>
+<span class="material-symbols-outlined text-xl" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+<!-- Switch State -->
+<div class="mt-10 pt-8 border-t border-outline-variant/20 text-center">
+<p class="text-on-surface-variant text-sm">
+                            すでにアカウントをお持ちですか？ 
+                            <a class="text-primary font-semibold hover:underline ml-1" href="#">ログイン</a>
+</p>
+</div>
+<!-- Loading Simulation State (Overlay) -->
+<!-- In a real app, this would be toggled. For the visual prompt, it's shown as a possibility -->
+<div class="hidden absolute inset-0 glass-card rounded-lg flex flex-col items-center justify-center z-20">
+<div class="w-12 h-12 border-4 border-primary-container border-t-primary rounded-full animate-spin mb-4"></div>
+<p class="text-primary font-medium">読み込み中...</p>
+</div>
+</div>
+<!-- Secondary Option: Social Login -->
+<div class="mt-8 flex flex-col gap-4">
+<p class="text-center text-xs text-on-surface-variant/60 uppercase tracking-widest font-medium">または</p>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 py-3 bg-surface-container-lowest ghost-border rounded-md hover:bg-surface-container transition-colors duration-300">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="currentColor"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="currentColor"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="currentColor"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="currentColor"></path>
+</svg>
+<span class="text-sm font-medium">Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 py-3 bg-surface-container-lowest ghost-border rounded-md hover:bg-surface-container transition-colors duration-300">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.129 22 16.99 22 12c0-5.523-4.477-10-10-10z" fill="currentColor"></path>
+</svg>
+<span class="text-sm font-medium">Facebook</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Global Footer (JSON Component Reference) -->
+<footer class="fixed bottom-0 left-0 w-full z-50 pointer-events-none">
+<div class="max-w-7xl mx-auto px-8 py-6 flex justify-between items-center w-full pointer-events-auto">
+<p class="text-on-surface-variant text-xs opacity-50">© 2024 The Ethereal Sanctuary. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-xs text-on-surface-variant/60 hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-xs text-on-surface-variant/60 hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-xs text-on-surface-variant/60 hover:text-primary transition-colors" href="#">Help Center</a>
+</div>
+</div>
+</footer>
+</body></html>

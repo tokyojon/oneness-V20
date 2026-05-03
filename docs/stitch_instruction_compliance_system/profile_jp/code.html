@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "outline": "#7f766b",
+                "outline-variant": "#d0c5b8",
+                "on-primary-fixed": "#271903",
+                "surface-bright": "#faf9f6",
+                "error-container": "#ffdad6",
+                "tertiary": "#535f72",
+                "on-primary": "#ffffff",
+                "on-tertiary-fixed-variant": "#3c475a",
+                "tertiary-container": "#b2bed4",
+                "secondary-fixed": "#f0e0ce",
+                "surface-container-highest": "#e3e2e0",
+                "secondary": "#685d4f",
+                "on-tertiary-container": "#414d5f",
+                "tertiary-fixed-dim": "#bbc7dd",
+                "on-secondary-fixed-variant": "#4f4538",
+                "on-tertiary-fixed": "#101c2c",
+                "surface-variant": "#e3e2e0",
+                "on-secondary-container": "#6e6354",
+                "surface-container-low": "#f4f3f1",
+                "tertiary-fixed": "#d7e3fa",
+                "inverse-primary": "#dec29f",
+                "on-tertiary": "#ffffff",
+                "inverse-surface": "#2f312f",
+                "secondary-fixed-dim": "#d3c4b3",
+                "on-surface-variant": "#4d463c",
+                "surface-container-lowest": "#ffffff",
+                "on-primary-container": "#5c492d",
+                "surface": "#faf9f6",
+                "inverse-on-surface": "#f2f1ee",
+                "background": "#faf9f6",
+                "primary-fixed-dim": "#dec29f",
+                "primary-fixed": "#fbdeb9",
+                "on-secondary": "#ffffff",
+                "on-error": "#ffffff",
+                "primary": "#705b3e",
+                "surface-container-high": "#e9e8e5",
+                "on-background": "#1a1c1a",
+                "primary-container": "#d4b996",
+                "on-error-container": "#93000a",
+                "surface-container": "#efeeeb",
+                "on-primary-fixed-variant": "#564428",
+                "secondary-container": "#f0e0ce",
+                "on-surface": "#1a1c1a",
+                "error": "#ba1a1a",
+                "surface-tint": "#705b3e",
+                "surface-dim": "#dbdad7",
+                "on-secondary-fixed": "#221a0f"
+            },
+            "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .dual-identity-gradient {
+            background: linear-gradient(135deg, #705b3e 0%, #d4b996 100%);
+        }
+        .persona-blur {
+            backdrop-filter: blur(8px);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="bg-[#faf9f6]/70 dark:bg-[#1a1c1a]/70 backdrop-blur-[24px] flex justify-between items-center px-8 py-4 w-full sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="abstract ethereal digital avatar with soft golden light and translucent layers representing a spiritual persona" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRHCyTYeY9cxk3Y3f_lzoVtu-BYO8hFvjDX0XsrDZiQfJ4tHeM1toGVSYSJjeY2suusMf2gBnnEBCPHNeziDub6uoB_2MGgZ5ecndg9Ryke0lHSNOCUQX1E3V_i_Ou_oFgE-h4c_HfDlSzQUueFnbAMUSunpVaqKyUmMvxndwp4KzXVPYhdlLKxOM6OTQONNJk31Hwq24zxdi61OF7c4rJdtOXmcUbdcT-a2kFmYxEMOM_mSglMzIuKqyrdbiTCaEAQxXyjd97YZeW"/>
+</div>
+<span class="text-xl font-bold tracking-tighter text-[#705b3e] dark:text-[#d4b996] font-headline">Oneness Kingdom</span>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-[#705b3e] dark:text-[#d4b996] hover:scale-[1.02] transition-transform duration-400 ease-in-out" data-icon="settings_heart">settings_heart</button>
+</div>
+</nav>
+<main class="max-w-screen-xl mx-auto px-6 pb-32 pt-8">
+<!-- Dual Identity Header -->
+<header class="relative mb-16">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-outline-variant/20 rounded-lg overflow-hidden">
+<!-- Persona Side -->
+<div class="relative p-12 flex flex-col items-center justify-center bg-surface-container-low text-center min-h-[400px]">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="w-full h-full dual-identity-gradient"></div>
+</div>
+<div class="relative z-10">
+<div class="w-40 h-40 rounded-full bg-primary-container mb-6 mx-auto overflow-hidden ring-4 ring-surface">
+<img class="w-full h-full object-cover persona-blur" data-alt="digital ethereal representation of a human soul in soft orange and cream tones high-end digital art" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhFU6Qw3L0PJq-TjWx7zEgVVpESDYYa2WV3mHjTpoHtisjQckrTUlHYAaaNs226NB4DwnVaeY3pcy7GSWc7YSFPd6RYEzpKzBXnHyIP3l771lKpke2FNFyvLoXWFrR77oiIDlWZnJtnJQtEDf06fpm2sRAhjwzW3XMtLausnSk10NoNDKfOZrRj704xUcbrBdnakQxzrUmLQcqyg1CWxGqlkvyuCWg3Y28wFKmmpi5CW7bYTbOe_FmmID8chJAdohSMI1FgyAhvTk2"/>
+</div>
+<h2 class="text-2xl font-bold font-headline mb-2 text-primary">ペルソナ・アバター</h2>
+<p class="text-on-surface-variant max-w-xs">Ethereal Traveler #882</p>
+</div>
+</div>
+<!-- Real Identity Side -->
+<div class="relative p-12 flex flex-col items-center justify-center bg-surface text-center min-h-[400px]">
+<div class="relative z-10">
+<div class="w-40 h-40 rounded-full bg-surface-container-highest mb-6 mx-auto overflow-hidden ring-4 ring-surface-container-low">
+<img class="w-full h-full object-cover" data-alt="professional studio portrait of a serene man with warm lighting and natural background editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4sQsFcyzhthqruiVzX3D5t9Gt3rwmkGskv4ATJvyL3K-GttGSIkWh5gMv_ID70WU09oBIpVu_ZR5NI066CHxA0oorvTiNCkTybdtaJ_cMF5zpJbrmIFRc2r3zgjFaUksSfuj2CjGlZnK80ID_AEAaOEWnL8gqmQszeAXlQjxzA5Ve0SMAQcnjsOCgsGPzobrcUAxOZD2hPzjnsVzk2378Qh6oh_zzVY_joLat_gKqlAbh_Sxpo-afOiIR8gofBwwSIoAp-UwOy2o9"/>
+</div>
+<h2 class="text-2xl font-bold font-headline mb-2">実体</h2>
+<p class="text-on-surface-variant max-w-xs">Kenji Sato / Creative Director</p>
+</div>
+</div>
+</div>
+<!-- Anonymity Slider (Floating UI) -->
+<div class="absolute left-1/2 bottom-0 -translate-x-1/2 translate-y-1/2 w-full max-w-md px-4">
+<div class="bg-surface/80 backdrop-blur-xl p-6 rounded-xl shadow-[0_48px_48px_rgba(26,28,26,0.04)] border border-outline-variant/10">
+<div class="flex justify-between items-center mb-4">
+<span class="text-xs font-medium tracking-widest text-on-surface-variant">プロフィール公開設定</span>
+<span class="material-symbols-outlined text-primary" data-icon="visibility">visibility</span>
+</div>
+<div class="relative h-2 bg-surface-container-highest rounded-full w-full">
+<div class="absolute left-0 top-0 h-full w-2/3 bg-primary rounded-full"></div>
+<div class="absolute left-2/3 top-1/2 -translate-x-1/2 -translate-y-1/2 w-6 h-6 bg-white rounded-full shadow-lg border-2 border-primary cursor-pointer hover:scale-110 transition-transform"></div>
+</div>
+<div class="flex justify-between mt-3 text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">
+<span>Anonymous</span>
+<span>Partial</span>
+<span>Transparent</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Bento Grid: Skills & Contributions -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 mt-24">
+<!-- Skill Cloud (Main Content) -->
+<section class="md:col-span-8 space-y-8">
+<div class="bg-surface-container-low p-10 rounded-lg">
+<div class="flex items-center gap-4 mb-10">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="auto_awesome">auto_awesome</span>
+<h3 class="text-3xl font-bold font-headline tracking-tight">自動生成スキル</h3>
+</div>
+<div class="flex flex-wrap gap-4">
+<!-- Skill Tags -->
+<div class="px-8 py-4 bg-surface rounded-full text-primary font-semibold flex items-center gap-3 hover:scale-[1.02] transition-transform duration-400 ease-in-out cursor-default">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span>
+<span>深層対話力</span>
+</div>
+<div class="px-8 py-4 bg-primary text-on-primary rounded-full font-semibold flex items-center gap-3 hover:scale-[1.02] transition-transform duration-400 ease-in-out cursor-default">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+<span>空間概念設計</span>
+</div>
+<div class="px-8 py-4 bg-surface-container-highest text-on-surface-variant rounded-full font-semibold flex items-center gap-3 hover:scale-[1.02] transition-transform duration-400 ease-in-out cursor-default">
+<span class="material-symbols-outlined" data-icon="brush">brush</span>
+<span>抽象表現</span>
+</div>
+<div class="px-8 py-4 bg-secondary-container text-on-secondary-container rounded-full font-semibold flex items-center gap-3 hover:scale-[1.02] transition-transform duration-400 ease-in-out cursor-default">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span>コミュニティ共鳴</span>
+</div>
+<div class="px-8 py-4 bg-surface rounded-full text-primary font-semibold flex items-center gap-3 hover:scale-[1.02] transition-transform duration-400 ease-in-out cursor-default">
+<span class="material-symbols-outlined" data-icon="cognition">cognition</span>
+<span>非言語的思考</span>
+</div>
+</div>
+</div>
+<!-- Contribution Log -->
+<div class="bg-surface-container rounded-lg p-10">
+<div class="flex justify-between items-center mb-8">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="history_edu">history_edu</span>
+<h3 class="text-3xl font-bold font-headline tracking-tight">貢献ログ</h3>
+</div>
+<button class="text-primary font-bold text-sm hover:underline">全履歴を見る</button>
+</div>
+<div class="space-y-6">
+<!-- Log Item 1 -->
+<div class="flex items-start gap-6 p-6 rounded-lg bg-surface-container-lowest transition-all hover:translate-x-2">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary-fixed" data-icon="volunteer_activism">volunteer_activism</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold">精神的メンターシップ</h4>
+<span class="text-xs text-on-surface-variant">2日前</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">新規参入者3名に対し、オンボーディングと精神的ケアを実施。コミュニティ調和度が+4.2%向上しました。</p>
+</div>
+</div>
+<!-- Log Item 2 -->
+<div class="flex items-start gap-6 p-6 rounded-lg bg-surface-container-lowest transition-all hover:translate-x-2">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed" data-icon="token">token</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold">マーケットプレイス流動性貢献</h4>
+<span class="text-xs text-on-surface-variant">5日前</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">独自のデジタル資質をマーケットに提供。共創エコシステムの拡大に寄与しました。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sidebar Insights -->
+<aside class="md:col-span-4 space-y-8">
+<!-- Persona Stats Card -->
+<div class="bg-primary p-8 rounded-lg text-on-primary relative overflow-hidden">
+<div class="absolute -right-10 -bottom-10 opacity-20 transform rotate-12">
+<span class="material-symbols-outlined text-[12rem]" data-icon="spa">spa</span>
+</div>
+<h4 class="text-sm font-bold uppercase tracking-widest opacity-80 mb-6">Persona Resonance</h4>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between mb-2">
+<span class="text-xs">スピリチュアル同期率</span>
+<span class="text-xs font-bold">92%</span>
+</div>
+<div class="h-1 bg-on-primary/20 rounded-full">
+<div class="h-full bg-on-primary w-[92%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="text-xs">貢献階級</span>
+<span class="text-xs font-bold">Lvl. 42 Oracle</span>
+</div>
+<div class="h-1 bg-on-primary/20 rounded-full">
+<div class="h-full bg-on-primary w-[42%]"></div>
+</div>
+</div>
+</div>
+<button class="w-full mt-10 py-4 bg-on-primary text-primary font-bold rounded-full hover:scale-105 transition-transform">
+                        能力を拡張する
+                    </button>
+</div>
+<!-- Personal Ecosystem Card -->
+<div class="bg-surface-container-high p-8 rounded-lg">
+<h4 class="font-bold mb-6">関与しているハブ</h4>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-md overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="minimalist mountain landscape at dawn in pastel colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzZ50Jlfcf4pgmH3EASsRyPLj3ReIncl6ZHIUlmasP4B2yhxXE6-LEr7TKks7D4_BK-1lsTw8DqX-8GCdV1rHedTqD2MCREcg717PpTZ3pP4Dulq-8m_Iji_PLmiqHGIryrxDoa7_u15bRfxIMbQxkQYQEBskxCcBVaqiWFjSLO_qcYAnVAvaKsS5BZbBxq9CRBCTtwEQWp89UUK-VJ8RmxKDl9oCUx1ILiKtF2kZ7KuBu2hw5QQSOxuU2tGUOqSM_FEiq-MbOjreH"/>
+</div>
+<span class="text-sm font-medium">静寂の庭園</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-md overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="abstract artistic aerial shot of forest mist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWwOex2SkFZUpiWKudK36k0qpQ9WwAwySIT-WegQXXbMG0mh6-66NQP4A5r1Mc4B1HPp9bxK0vFHXhLUb1uDrR0lRunUvIgqICxZVxxRkmj81_VBzEdvPr2BOkRR8vU3qtTXurOMhxxSys8YB3RXtXve2O3A3El8zeaI1Wsw7zUIkNtG0LbiqVz9gN3ijHk_pYxSQ8U41oyNDdKGVE5LI9LT7ezaY1hhTWLDKPEUaBAp3DtKKVqfDOLdza2Jr8tYb05CWgPdMbHt8G"/>
+</div>
+<span class="text-sm font-medium">霧の思考集積所</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-md overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="architectural minimalism concrete building with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzhimo4oOqcLG8gMUSur3hPa-as9C3XVtvWMEgE0Q-pa79SOgnk37Focyka3Sdp0_o08f55kLoI4CTWeim_dptt_csH_F0Q_TP795nfpEaa9aWFiuHIXviWDrZtkLg5INPYUGdd8xgXcZxhx3Zarn7EbveLI_kn9Sum1Ge4CvTGcNbYSpROziuxsTnpEWke2thOLz-jK_RpXqSu5oq59oCoLwBY54AX3RKClZTXmWqDqlzreNtl5zSKvAQpJUjtGMNcAgAtcrFM9HO"/>
+</div>
+<span class="text-sm font-medium">構築された真理の塔</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-8 left-0 right-0 mx-auto flex justify-around items-center z-50 bg-[#faf9f6]/60 dark:bg-[#1a1c1a]/60 backdrop-blur-[20px] w-[92%] max-w-lg rounded-[3rem] px-6 py-3 shadow-[0_48px_48px_rgba(26,28,26,0.04)]">
+<a class="flex flex-col items-center justify-center text-[#4d463c] dark:text-[#a09a90] opacity-70 hover:opacity-100 scale-105 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="diversity_1">diversity_1</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Connections</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d463c] dark:text-[#a09a90] opacity-70 hover:opacity-100 scale-105 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Hub</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d463c] dark:text-[#a09a90] opacity-70 hover:opacity-100 scale-105 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Market</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d463c] dark:text-[#a09a90] opacity-70 hover:opacity-100 scale-105 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Wallet</span>
+</a>
+<!-- Active Tab: Profile (Represented by Tasks label for this context or generally current view) -->
+<a class="flex flex-col items-center justify-center bg-[#705b3e] dark:bg-[#d4b996] text-white dark:text-[#1a1c1a] rounded-full w-12 h-12 transition-all duration-500 scale-110" href="#">
+<span class="material-symbols-outlined" data-icon="spa" style="font-variation-settings: 'FILL' 1;">spa</span>
+</a>
+</nav>
+</body></html>

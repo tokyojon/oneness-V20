@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#7f766b",
+                    "outline-variant": "#d0c5b8",
+                    "on-primary-fixed": "#271903",
+                    "surface-bright": "#faf9f6",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#535f72",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "tertiary-container": "#b2bed4",
+                    "secondary-fixed": "#f0e0ce",
+                    "surface-container-highest": "#e3e2e0",
+                    "secondary": "#685d4f",
+                    "on-tertiary-container": "#414d5f",
+                    "tertiary-fixed-dim": "#bbc7dd",
+                    "on-secondary-fixed-variant": "#4f4538",
+                    "on-tertiary-fixed": "#101c2c",
+                    "surface-variant": "#e3e2e0",
+                    "on-secondary-container": "#6e6354",
+                    "surface-container-low": "#f4f3f1",
+                    "tertiary-fixed": "#d7e3fa",
+                    "inverse-primary": "#dec29f",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2f312f",
+                    "secondary-fixed-dim": "#d3c4b3",
+                    "on-surface-variant": "#4d463c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#5c492d",
+                    "surface": "#faf9f6",
+                    "inverse-on-surface": "#f2f1ee",
+                    "background": "#faf9f6",
+                    "primary-fixed-dim": "#dec29f",
+                    "primary-fixed": "#fbdeb9",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary": "#705b3e",
+                    "surface-container-high": "#e9e8e5",
+                    "on-background": "#1a1c1a",
+                    "primary-container": "#d4b996",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#efeeeb",
+                    "on-primary-fixed-variant": "#564428",
+                    "secondary-container": "#f0e0ce",
+                    "on-surface": "#1a1c1a",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#705b3e",
+                    "surface-dim": "#dbdad7",
+                    "on-secondary-fixed": "#221a0f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .masonry { column-count: 2; column-gap: 1.5rem; }
+        @media (min-width: 1024px) { .masonry { column-count: 3; } }
+        .masonry-item { break-inside: avoid; margin-bottom: 1.5rem; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center px-8 py-4 w-full sticky top-0 z-50 bg-[#faf9f6]/70 backdrop-blur-[24px]">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="A minimalist and peaceful user avatar with soft brown and beige tones representing a spiritual persona." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlmNqL-Iuoc2hA0xELbNq8ICanCyQFRl3Ig4waggZdkAbHVx6roxJixYK7eXXxvCBX-qbli_QLOZYu9Sr13wv4pcB61KeeLC1QA80ZhGsTjK4MXstmYaNWOsZM9krzy3dwIFitHWEr4l1xgTVFyjdhacJADIFjEmhNKiTo7gf7bhtlrEN5RvLHJHluWauJqNdsAXsh5fLPQc1i8NVPiSvWJgn1lfw3YokjqrUykSDbh3kRZ3SK8bZ0HC6zIu3sJlCO_jar_E3tS208"/>
+</div>
+<span class="text-xl font-bold tracking-tighter text-[#705b3e] font-headline">Oneness Kingdom</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center text-[#705b3e] hover:scale-[1.02] transition-transform duration-400 ease-in-out">
+<span class="material-symbols-outlined">settings_heart</span>
+</button>
+</header>
+<main class="max-w-7xl mx-auto px-6 pb-32">
+<!-- Hero Section -->
+<section class="mt-8 mb-12">
+<div class="relative h-[400px] w-full rounded-xl overflow-hidden bg-primary-container">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/40 to-transparent z-10"></div>
+<img alt="Community Banner" class="w-full h-full object-cover" data-alt="A wide cinematic shot of a peaceful, sun-drenched minimalist community plaza with wooden architecture and lush gardens in soft golden light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrUgJ3P9hFfOBAQfdeSsZ4gzyM_C7yb7iMGBSZnU_6sBB51CXP6ni-jzw3CoAyq2hjGK378T1veyDiKoxoQ4LTvhlu8uZYGW4FfK4urLLVTatuPUtdRTTXfSfozrsECFJyol0ldNRLgaM2kfNIxMw_k8iaLrlpg2MKEB8Z82qdHn4iov2CWL7s3M5ffPRHRKKycmCkneAN79bPHI6JLYcE_-HQRygYIgOnAB2a3BhdcRaL38o63M8rv1oLIYPRZcFCXDXtBH--49f9"/>
+<div class="absolute bottom-12 left-12 z-20 max-w-2xl">
+<h1 class="text-display-lg text-5xl font-extrabold tracking-[-0.02em] text-surface-lowest font-headline leading-[1.5] mb-4 text-white">
+                        Civic Harmony &amp;<br/>Collective Growth
+                    </h1>
+<p class="text-white/90 text-lg font-medium tracking-wide">穏やかな対話と共創の場へようこそ。</p>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Sidebar / Categories -->
+<aside class="lg:col-span-3 space-y-8">
+<div>
+<h2 class="text-sm font-bold tracking-widest text-on-surface-variant uppercase mb-6 font-headline">カテゴリー</h2>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-surface-container-low text-primary font-semibold transition-all" href="#">
+<span class="material-symbols-outlined">waves</span>
+<span>マインドフルネス</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">eco</span>
+<span>サステナブル</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">architecture</span>
+<span>都市計画</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">palette</span>
+<span>芸術・文化</span>
+</a>
+</nav>
+</div>
+<div class="bg-surface-container-low p-6 rounded-lg">
+<div class="flex items-center gap-2 mb-4 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<h3 class="font-bold text-sm">AI 監査 &amp; 管理者レビュー</h3>
+</div>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                        当コミュニティは AI 技術により常に健全性が保たれています。すべての活動は透明性を持って管理されます。
+                    </p>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="lg:col-span-9 space-y-16">
+<!-- Town Hall (Forum Style) -->
+<section>
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-3xl font-bold font-headline tracking-tight text-on-surface">タウンホール</h2>
+<button class="text-primary font-semibold text-sm hover:underline">すべて表示</button>
+</div>
+<div class="space-y-4">
+<!-- Forum Thread Item -->
+<div class="bg-surface-container-low p-6 rounded-lg flex items-start gap-6 hover:bg-surface-container-high transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">forum</span>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-1">
+<span class="text-[10px] uppercase tracking-widest font-bold text-primary px-2 py-0.5 bg-primary/10 rounded">重要</span>
+<span class="text-xs text-on-surface-variant">3時間前 • 市民評議会</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface mb-2">第4期居住区における緑地比率の拡大に関する提案</h4>
+<div class="flex items-center gap-4 text-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">comment</span> 42</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">favorite</span> 128</span>
+</div>
+</div>
+</div>
+<!-- Forum Thread Item -->
+<div class="bg-surface-container-low p-6 rounded-lg flex items-start gap-6 hover:bg-surface-container-high transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-tertiary-container/20 flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">energy_savings_leaf</span>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-1">
+<span class="text-xs text-on-surface-variant">昨日 • エネルギー局</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface mb-2">次世代型クリーンエネルギー網の導入スケジュールについて</h4>
+<div class="flex items-center gap-4 text-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">comment</span> 15</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">favorite</span> 56</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Events (Masonry Style) -->
+<section>
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-3xl font-bold font-headline tracking-tight text-on-surface">今後のイベント</h2>
+<button class="flex items-center gap-2 px-6 py-2 rounded-full bg-primary text-white font-bold text-sm hover:scale-[1.02] transition-transform">
+<span class="material-symbols-outlined text-sm">add</span>
+<span>企画を提案</span>
+</button>
+</div>
+<div class="masonry">
+<!-- Masonry Item 1 -->
+<div class="masonry-item group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden bg-surface-container-low">
+<img alt="Yoga Event" class="w-full aspect-[3/4] object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A peaceful yoga session in an open-air wooden pavilion surrounded by mountains at sunrise, soft warm morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmqb1hSeuExYGbgHZp4mJFWAVYBO8a-rKlu-gvX8r3dMTQFJHunFFyOOPuge8axsaYDUarxFgjbXD0eAFTD-R6s6sSFwmiracHaQQLcFltWmUAb4nAxazbHx0YsRa0N7WEcWdERlfOE-oAXMZjzW-YZWzizeaBm1AKpEu93JpeYaEaq-OhtXTa-m8Y_mP3Tr_yZ-ufY7e8GEZojphgJB_69ftpoyovlNbyQjcleopyaxXI5peIDQo0Nj5GnGlT0CrC68Tz4Yn_V-DW"/>
+<div class="p-6">
+<span class="text-xs font-bold text-primary uppercase tracking-tighter mb-2 block">10月12日 (土)</span>
+<h4 class="text-xl font-bold mb-3 leading-tight">日の出の瞑想とヨガセッション</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">心身を整え、新しい一日を共に迎える神聖な時間です。</p>
+</div>
+</div>
+</div>
+<!-- Masonry Item 2 -->
+<div class="masonry-item group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden bg-surface-container-low">
+<img alt="Garden Event" class="w-full aspect-square object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Overhead view of hands planting seedlings in a rich dark soil of a community garden, soft overcast daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAUQ9vyLKCvo86z1uzNL1HMxT0UMLG-hx9ZK0kQl2r5U8Z74bb1WA4Uj3VAkY-ONpqBc4_yCUMurnGyuojQyEzejUQZNNbrECIB2RO2GYygvg2dr_yDWMLkUkkC6TedjkuJ_MT95GNmaV1JTn7EqnPQoEd3dtPYjV4qLE63a8Ue1IWmZoJXopCfIuSpQC_w6gY0YgVtfNevpBw8cwPRaJAS-L8X6pym7T2vBkZ_TehjjH_2SmkNa34f8Cly0b4w6RtYYVY_BUtEPjf"/>
+<div class="p-6">
+<span class="text-xs font-bold text-primary uppercase tracking-tighter mb-2 block">10月15日 (火)</span>
+<h4 class="text-xl font-bold mb-3 leading-tight">コミュニティガーデン収穫祭</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">共に育てた恵みを分かち合い、大地の豊かさに感謝します。</p>
+</div>
+</div>
+</div>
+<!-- Masonry Item 3 -->
+<div class="masonry-item group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden bg-surface-container-low">
+<div class="p-8 bg-primary-container/10 border-2 border-dashed border-primary-container/30 rounded-lg h-48 flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">lightbulb</span>
+<h4 class="font-bold text-primary">あなたのアイデアを募集</h4>
+<p class="text-xs text-on-surface-variant mt-2">新しい文化を共に作りましょう</p>
+</div>
+</div>
+</div>
+<!-- Masonry Item 4 -->
+<div class="masonry-item group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden bg-surface-container-low">
+<img alt="Music Event" class="w-full aspect-[9/12] object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A string quartet performing in a modern minimalist hall with huge glass windows showing a sunset forest, ethereal and calm atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgW4UwohkWyYYW_xlRlRzmhdD58aslUE-9bGcVtdMuxLLmKLGQRZnHqExEbamjEi97GKtcKMQQt5F5LGE2_CyLW--pcxSWN7HOPK2RCXvurGyk0pfhHbYzmSmENf16yPZorg00-jFZqUTDGkclETSob7uegpFY4JHlApjMD5ChByQRPl0Jz89K85Yt_MxsHSGIyGdfc2D1uUsaTSW0t2HGPmhjEhi0Tz6EYPlw06cQLcPNdTVQu5zkUGknJqDprwFFBL0sWd8HsVms"/>
+<div class="p-6">
+<span class="text-xs font-bold text-primary uppercase tracking-tighter mb-2 block">10月20日 (日)</span>
+<h4 class="text-xl font-bold mb-3 leading-tight">黄昏の弦楽四重奏</h4>
+<p class="text-sm text-on-surface-variant line-clamp-2">静寂の中に響く旋律が、心に平安をもたらします。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-8 left-0 right-0 mx-auto flex justify-around items-center z-50 bg-[#faf9f6]/60 backdrop-blur-[20px] w-[92%] max-w-lg rounded-[3rem] px-6 py-3 shadow-[0_48px_48px_rgba(26,28,26,0.04)]">
+<a class="flex flex-col items-center justify-center text-[#4d463c] opacity-70 hover:opacity-100 scale-105 transition-all" href="#">
+<span class="material-symbols-outlined">diversity_1</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Connections</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#705b3e] text-white rounded-full w-12 h-12 transition-all duration-500 scale-110" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome_motion</span>
+<!-- No label for active to maintain minimalist pill aesthetic -->
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d463c] opacity-70 hover:opacity-100 scale-105 transition-all" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Market</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d463c] opacity-70 hover:opacity-100 scale-105 transition-all" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Wallet</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d463c] opacity-70 hover:opacity-100 scale-105 transition-all" href="#">
+<span class="material-symbols-outlined">spa</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Tasks</span>
+</a>
+</nav>
+</body></html>

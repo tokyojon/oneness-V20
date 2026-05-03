@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Oneness Kingdom | Oneness System</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#7f766b",
+                    "outline-variant": "#d0c5b8",
+                    "on-primary-fixed": "#271903",
+                    "surface-bright": "#faf9f6",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#535f72",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "tertiary-container": "#b2bed4",
+                    "secondary-fixed": "#f0e0ce",
+                    "surface-container-highest": "#e3e2e0",
+                    "secondary": "#685d4f",
+                    "on-tertiary-container": "#414d5f",
+                    "tertiary-fixed-dim": "#bbc7dd",
+                    "on-secondary-fixed-variant": "#4f4538",
+                    "on-tertiary-fixed": "#101c2c",
+                    "surface-variant": "#e3e2e0",
+                    "on-secondary-container": "#6e6354",
+                    "surface-container-low": "#f4f3f1",
+                    "tertiary-fixed": "#d7e3fa",
+                    "inverse-primary": "#dec29f",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2f312f",
+                    "secondary-fixed-dim": "#d3c4b3",
+                    "on-surface-variant": "#4d463c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#5c492d",
+                    "surface": "#faf9f6",
+                    "inverse-on-surface": "#f2f1ee",
+                    "background": "#faf9f6",
+                    "primary-fixed-dim": "#dec29f",
+                    "primary-fixed": "#fbdeb9",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary": "#705b3e",
+                    "surface-container-high": "#e9e8e5",
+                    "on-background": "#1a1c1a",
+                    "primary-container": "#d4b996",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#efeeeb",
+                    "on-primary-fixed-variant": "#564428",
+                    "secondary-container": "#f0e0ce",
+                    "on-surface": "#1a1c1a",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#705b3e",
+                    "surface-dim": "#dbdad7",
+                    "on-secondary-fixed": "#221a0f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(250, 249, 246, 0.7);
+            backdrop-filter: blur(24px);
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #faf9f6;
+            color: #1a1c1a;
+        }
+        h1, h2, h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased pb-32">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center px-8 py-4 w-full sticky top-0 z-50 bg-[#faf9f6]/70 backdrop-blur-[24px] transition-all">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container overflow-hidden">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="Abstract ethereal portrait of a spiritual persona with soft golden aura and cosmic background textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPbzgdXKvHY4fUrA1Pqm0sg9Mo-SObJVMfz1HTIMC2z4EdJ5qi9Dv0JQafvauZ1qc7lm77GmpBbgMUYDacsWq4mtZbEu1-80vlXZRzVV7TgXQEpHBESGyBHAmQd6P258Y75ojAKlhN84cRYA6HEompP0MvITPicbAdNhYtD1V0FI10QaWjAjX9G4umw2Vb1TEGXdr7LYLNYFU17c3GwYcBAd1ZhhIj9QnE8Ua6R3ZY7b0RVPpn9VW1IGSvLybeFVBGXCdj_sfXZc2z"/>
+</div>
+<h1 class="text-xl font-bold tracking-tighter text-primary">Oneness Kingdom</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 text-[#705b3e] font-semibold">
+<span class="hover:opacity-70 cursor-pointer">Hub</span>
+<span class="hover:opacity-70 cursor-pointer">Governance</span>
+</nav>
+<button class="material-symbols-outlined text-primary hover:scale-[1.02] transition-transform duration-400 ease-in-out cursor-pointer" data-icon="settings_heart">settings_heart</button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12 space-y-20">
+<!-- Hero: Governance Overview -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<span class="px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-sm font-semibold tracking-wider">ONENESS SYSTEM</span>
+<h2 class="text-5xl md:text-6xl font-extrabold tracking-[-0.04em] leading-[1.1] text-on-surface">システム概要</h2>
+<p class="text-xl text-on-surface-variant leading-relaxed max-w-xl">
+                    Oneness Kingdomの根幹を支える統治システム。徳（Honor Points）を積み、世界平和通貨（WNP）の循環を支えることで、王国の秩序と繁栄が保たれます。
+                </p>
+<div class="flex gap-4">
+<button class="px-8 py-4 rounded-xl bg-primary text-on-primary font-bold hover:scale-[1.02] transition-all duration-400">ボーナスを請求する</button>
+<button class="px-8 py-4 rounded-xl border border-outline-variant/30 text-primary font-bold hover:bg-surface-container-low transition-all">詳細ガイド</button>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute inset-0 bg-primary-container/20 rounded-[3rem] blur-3xl group-hover:bg-primary-container/30 transition-all duration-700"></div>
+<div class="relative bg-surface-container-low rounded-[3rem] p-10 border border-outline-variant/10 shadow-sm overflow-hidden h-[400px] flex flex-col justify-center items-center text-center">
+<img alt="Ethereal Sanctuary" class="absolute inset-0 w-full h-full object-cover opacity-10" data-alt="Atmospheric light beams through an ancient stone temple hall with floating dust particles and serene aura" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChI1I6ftZvB3KddZJpj-HBmEXVjPyLWMnopIviFUv2QplCIcbo0H_stymL0kA3YsdAbxUJVpINE8eW-oZKad6waq2b-Z4opGZw8gS-Jwqav44nemJ96UdgT5xCZ0wcqI_BrW_jrBqI1LizBxG338ufJ_jN_zcJG1X6fvlHmXpyKI_YBetW4DT9DwMa3MpgZIRCcMlPC-CfsfdRHTuHgOfo7M3Lgr9QCAdqJcV2aTVzqqyS3W5XCdIQB0VxqiFFatW_hTxPIWfA__HN"/>
+<div class="relative z-10 space-y-4">
+<div class="w-24 h-24 mx-auto rounded-full bg-surface-container-highest flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-5xl text-primary" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+</div>
+<h3 class="text-3xl font-bold text-primary">審判の塔</h3>
+<p class="text-on-surface-variant italic">Judgment Tower</p>
+<p class="max-w-xs mx-auto text-sm text-outline">公平なる判断と徳の蓄積が行われる場所。あなたの行動はすべて、ここでの評価へと繋がります。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Stats & Mechanics -->
+<section class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+<!-- HP Status (Circular) -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-lg p-8 flex items-center justify-between shadow-sm">
+<div class="space-y-4">
+<h4 class="text-lg font-bold text-on-surface">現在の徳 (HP)</h4>
+<p class="text-4xl font-extrabold text-primary">1,240 <span class="text-base font-normal text-outline">pts</span></p>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-primary text-sm">trending_up</span>
+<span class="text-xs font-medium text-primary">+12% Since last full moon</span>
+</div>
+</div>
+<div class="relative w-32 h-32">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-surface-container" cx="64" cy="64" fill="transparent" r="58" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary-container" cx="64" cy="64" fill="transparent" r="58" stroke="currentColor" stroke-dasharray="364.4" stroke-dashoffset="91.1" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">spa</span>
+</div>
+</div>
+</div>
+<!-- WNP Balance -->
+<div class="bg-primary rounded-lg p-8 text-on-primary shadow-lg flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-3xl">token</span>
+<span class="text-xs opacity-70 uppercase tracking-widest">WNP Currency</span>
+</div>
+<div class="mt-8">
+<p class="text-sm opacity-80">Wallet Balance</p>
+<p class="text-3xl font-bold">8,500.25</p>
+</div>
+</div>
+<!-- Badge/Rank -->
+<div class="bg-surface-container-high rounded-lg p-8 flex flex-col items-center justify-center text-center space-y-3">
+<div class="w-16 h-16 rounded-full bg-white shadow-sm flex items-center justify-center border-4 border-primary-fixed">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<p class="font-bold text-on-surface">Guardian Rank</p>
+<p class="text-xs text-on-surface-variant">Next rank: Saint Tier (2,000 HP)</p>
+</div>
+</section>
+<!-- Dashboard: Pending Reviews -->
+<section class="space-y-8">
+<div class="flex justify-between items-end">
+<div>
+<h3 class="text-3xl font-bold text-on-surface">待機中のレビュー案件</h3>
+<p class="text-on-surface-variant mt-2">コミュニティの品質維持のため、あなたの公正な判断が必要です。</p>
+</div>
+<button class="text-primary font-semibold flex items-center gap-2 hover:underline">
+                    すべてを見る <span class="material-symbols-outlined">arrow_right_alt</span>
+</button>
+</div>
+<div class="space-y-4">
+<!-- Case Item 1 -->
+<div class="group bg-surface-container-low hover:bg-surface-container rounded-lg p-6 flex flex-col md:flex-row items-center gap-6 transition-all duration-400 border border-transparent hover:border-outline-variant/20">
+<div class="w-16 h-16 rounded-xl bg-surface-container-highest flex items-center justify-center overflow-hidden">
+<img alt="Post Content" class="w-full h-full object-cover" data-alt="Minimalist abstract digital art of flowing liquid gold and silver waves with soft reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRBEAlsfC-pnoxHMFa1Xw766Ep3Clf3hMS_VxBWSFZBkpn5GeMM9wC0-U5yHgcExdmPmtC3NVnj2DcMGBnmvoLB8ljRWfkOw5FE67jf3K7iHYPYVI6QxTt_wvj3qun4j2CHEh3_gFm12mTsSoha2wiWhkM9kIdkn2enscmfYOY5-iKvGbOMTpFU-X7dBCtTFHpVc51QHT2TF7OkqOaR1O5GMwvdTbzIgA-xLYPvRrh7M9gOMocC7aTDtF4pbtLd1sqmBexO_EW7BKl"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-1">
+<span class="text-xs font-bold text-outline-variant uppercase tracking-tighter">Case #8821</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-xs font-medium text-tertiary">Reported for Bias</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface">「調和の鐘」イベントに関する不適切な記述の再評価</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1">この投稿は地域コミュニティの平和的交流を損なう表現が含まれているとの報告がありました...</p>
+</div>
+<div class="flex gap-3 w-full md:w-auto">
+<button class="flex-1 md:flex-none px-6 py-2.5 rounded-lg bg-surface-container-highest text-on-surface font-semibold text-sm hover:bg-outline-variant/20 transition-all">破棄</button>
+<button class="flex-1 md:flex-none px-6 py-2.5 rounded-lg bg-primary text-on-primary font-semibold text-sm shadow-md hover:scale-[1.05] transition-all">レビュー開始</button>
+</div>
+</div>
+<!-- Case Item 2 -->
+<div class="group bg-surface-container-low hover:bg-surface-container rounded-lg p-6 flex flex-col md:flex-row items-center gap-6 transition-all duration-400 border border-transparent hover:border-outline-variant/20">
+<div class="w-16 h-16 rounded-xl bg-surface-container-highest flex items-center justify-center overflow-hidden">
+<img alt="Post Content" class="w-full h-full object-cover" data-alt="Majestic mountain landscape at dawn with soft pink clouds and sharp jagged peaks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARRkuq0mORh2AfNJok2bxKr6r-GJrN_NvdiaXgeDmyi2_1Zk67wwAPq8KjKWhu6rErVLcjxy4R7kTT3Hxxo9qEWLqXSLLsOqG8DNKQjb8LpJYXGt62J7xrVqLFrvygreD5PSjZw4wcKkI4WoZ9xF-M4qZwUfs8bjUTNh1oQjWQWKI-Vm7Y1AW7Z3NfAlr4kSs-afhRZGf689Nfk_ODRvU5_D22C8brlO3iJvoxY8ZxDxZv159uVi3D0BmVamgyXhtxM1GINrIULcOG"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-1">
+<span class="text-xs font-bold text-outline-variant uppercase tracking-tighter">Case #8825</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-xs font-medium text-tertiary">Copyright Claim</span>
+</div>
+<h4 class="text-lg font-bold text-on-surface">デジタル聖域の聖典画像の使用権限確認</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1">公式ガイドラインに基づく神殿アセットの使用が認められているか確認が必要です。</p>
+</div>
+<div class="flex gap-3 w-full md:w-auto">
+<button class="flex-1 md:flex-none px-6 py-2.5 rounded-lg bg-surface-container-highest text-on-surface font-semibold text-sm hover:bg-outline-variant/20 transition-all">破棄</button>
+<button class="flex-1 md:flex-none px-6 py-2.5 rounded-lg bg-primary text-on-primary font-semibold text-sm shadow-md hover:scale-[1.05] transition-all">レビュー開始</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Infographic: HP/WNP Mechanics -->
+<section class="bg-surface-container-low rounded-lg p-12 overflow-hidden relative">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-5 pointer-events-none">
+<img alt="Pattern" class="w-full h-full object-cover" data-alt="Deep blue space nebulae with glowing particles and soft celestial dust textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUlORqT3VxjXjzrS5s8UjhGDvFZBc3R0WczbbO1U95y49mGKgXF9zB9lMrDwpQpal03-6CX7wB0jygJrCqVC8gaWcqRIiJonOuKqZnyGayJSyDsdyCbtxs-Yaq5ydHS3vCq5cWYRV3dWeK1WP28YgQTmu-t2t4lXRAVSj07M-i2ua8a3_xJQrkigeKcrIhevLFa_-IvxA5TpOx2PHSiJi6ZvCck_B_Ip2N-xNuP8AJxKMEb5QgBUm3JJg40mgEHbYHFmtP_oY2sd4q"/>
+</div>
+<div class="max-w-2xl space-y-12">
+<h3 class="text-3xl font-bold text-on-surface">循環の法則</h3>
+<div class="space-y-10">
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex-shrink-0 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined font-bold">volunteer_activism</span>
+</div>
+<div>
+<h5 class="text-xl font-bold text-on-surface mb-2">1. 貢献による徳 (HP) の獲得</h5>
+<p class="text-on-surface-variant leading-relaxed">コミュニティへの助言、レビュー案件の消化、または公共の場での善行により、あなたのHPが増加します。HPは王国内での発言力と信頼の証です。</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex-shrink-0 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined font-bold">currency_exchange</span>
+</div>
+<div>
+<h5 class="text-xl font-bold text-on-surface mb-2">2. WNPボーナスの算出</h5>
+<p class="text-on-surface-variant leading-relaxed">保有するHPの量と活動期間に応じて、毎月一定のWNP（世界平和通貨）が分配されます。高いHPはより高い分配率を意味します。</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex-shrink-0 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined font-bold">cycle</span>
+</div>
+<div>
+<h5 class="text-xl font-bold text-on-surface mb-2">3. 再投資と循環</h5>
+<p class="text-on-surface-variant leading-relaxed">獲得したWNPを他のメンバーの支援やプロジェクトの資金として再投資することで、さらなるHPを獲得し、王国の繁栄に貢献できます。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-8 left-0 right-0 mx-auto flex justify-around items-center z-50 bg-[#faf9f6]/60 backdrop-blur-[20px] w-[92%] max-w-lg rounded-[3rem] px-6 py-3 shadow-[0_48px_48px_rgba(26,28,26,0.04)]">
+<div class="flex flex-col items-center justify-center text-[#4d463c] opacity-70 hover:opacity-100 scale-105 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-2xl">diversity_1</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Connections</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#4d463c] opacity-70 hover:opacity-100 scale-105 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-2xl">auto_awesome_motion</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Hub</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#4d463c] opacity-70 hover:opacity-100 scale-105 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-2xl">storefront</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Market</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#4d463c] opacity-70 hover:opacity-100 scale-105 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-2xl">account_balance_wallet</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Wallet</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#705b3e] text-white rounded-full w-12 h-12 transition-all duration-500 cursor-pointer shadow-lg scale-110">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">spa</span>
+<span class="sr-only">Tasks</span>
+</div>
+</nav>
+</body></html>

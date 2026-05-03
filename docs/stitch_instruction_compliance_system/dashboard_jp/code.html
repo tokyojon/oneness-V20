@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#414d5f",
+                        "tertiary-container": "#b2bed4",
+                        "secondary": "#685d4f",
+                        "on-primary-container": "#5c492d",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#221a0f",
+                        "surface-container-low": "#f4f3f1",
+                        "secondary-fixed-dim": "#d3c4b3",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e9e8e5",
+                        "primary-fixed-dim": "#dec29f",
+                        "primary": "#705b3e",
+                        "on-primary-fixed-variant": "#564428",
+                        "primary-container": "#d4b996",
+                        "tertiary-fixed-dim": "#bbc7dd",
+                        "outline": "#7f766b",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dbdad7",
+                        "tertiary": "#535f72",
+                        "secondary-container": "#f0e0ce",
+                        "surface-bright": "#faf9f6",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#705b3e",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#271903",
+                        "inverse-primary": "#dec29f",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#101c2c",
+                        "on-background": "#1a1c1a",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e3e2e0",
+                        "surface-container": "#efeeeb",
+                        "tertiary-fixed": "#d7e3fa",
+                        "inverse-surface": "#2f312f",
+                        "on-tertiary-fixed-variant": "#3c475a",
+                        "on-surface": "#1a1c1a",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#4d463c",
+                        "on-secondary-fixed-variant": "#4f4538",
+                        "on-secondary-container": "#6e6354",
+                        "inverse-on-surface": "#f2f1ee",
+                        "background": "#faf9f6",
+                        "surface": "#faf9f6",
+                        "surface-variant": "#e3e2e0",
+                        "secondary-fixed": "#f0e0ce",
+                        "primary-fixed": "#fbdeb9",
+                        "outline-variant": "#d0c5b8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glassmorphic-tonal-lift {
+            background: rgba(250, 249, 246, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .bento-card {
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .bento-card:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-[#faf9f6]/70 backdrop-blur-xl transition-all duration-400">
+<div class="flex justify-between items-center px-8 py-4 w-full max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container overflow-hidden">
+<img alt="User Soul Archetype Avatar" class="w-full h-full object-cover" data-alt="Abstract ethereal portrait of a wise figure with glowing aura, soft sand and gold tones, digital art style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC94ZxVOvwQ_FyAeOexsacWBd1xdmFDFYtRZws0UC3Wxvmho-4-00gaJI6RW2mwWWJyJmUQhVvofrLObTv3NCk8tOZ-bHx95IF-CCDFrkRlR7ZrQpcCJ3B1Wjve6EhLISkN6vQuXtiXwCWN4W2M0gymFEOToRZksCyRi3ca0mrJSKk6jXtD0zmLbBXYA-rk4ojwBxTnsmtu0arBqR0Qaqa2AqXg2GP1oHKV82vQWA5bU1_WJffAhbDXaQivKdHjo96pG5aNMdFO_KAr"/>
+</div>
+<h1 class="text-xl font-bold tracking-tighter text-[#705b3e] uppercase font-headline">Oneness Kingdom</h1>
+</div>
+<button class="text-[#705b3e] hover:opacity-80 transition-opacity duration-400">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<main class="px-6 mt-4 max-w-md mx-auto space-y-6">
+<!-- Welcome Hero Section -->
+<section class="space-y-1">
+<p class="text-on-surface-variant font-label text-xs uppercase tracking-widest">Digital Sanctuary</p>
+<h2 class="text-3xl font-headline font-light tracking-tight text-on-surface">おはようございます</h2>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-2 gap-4">
+<!-- Profile Summary Card (Large) -->
+<div class="col-span-2 bento-card bg-surface-container-low rounded-lg p-6 flex items-center justify-between shadow-[0_4px_48px_rgba(26,28,26,0.04)]">
+<div class="space-y-3">
+<div>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest font-semibold mb-1">現在の称号 (Role)</p>
+<p class="text-lg font-headline font-medium text-primary">光の調停者 (Mediator of Light)</p>
+</div>
+<div>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest font-semibold mb-1">コミュニティでの役割</p>
+<p class="text-sm text-on-surface">導き手 (Guide)</p>
+</div>
+</div>
+<div class="w-16 h-16 rounded-full bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<!-- Stats: Contribution Points -->
+<div class="col-span-1 bento-card bg-surface-container-highest rounded-lg p-5 space-y-2">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+<p class="text-[10px] font-bold uppercase tracking-widest">貢献ポイント</p>
+</div>
+<p class="text-2xl font-headline font-semibold text-on-surface">12,840</p>
+<p class="text-[10px] text-on-surface-variant italic">+120 今週</p>
+</div>
+<!-- Stats: Transactions -->
+<div class="col-span-1 bento-card bg-surface-container-high rounded-lg p-5 space-y-2">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-sm">history_edu</span>
+<p class="text-[10px] font-bold uppercase tracking-widest">活動件数</p>
+</div>
+<p class="text-2xl font-headline font-semibold text-on-surface">42</p>
+<p class="text-[10px] text-on-surface-variant italic">最終：2日前</p>
+</div>
+<!-- AI Sanctuary Chat -->
+<div class="col-span-2 bento-card bg-primary text-on-primary rounded-lg p-6 overflow-hidden relative group">
+<!-- Subtle Gradient Glow -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary via-primary to-primary-container opacity-20"></div>
+<div class="relative z-10 space-y-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined animate-pulse">psychology</span>
+<h3 class="text-sm font-headline font-semibold tracking-wide uppercase">AI Sanctuary Chat</h3>
+</div>
+<p class="text-sm leading-relaxed opacity-90">キングダムの理念、WNPの仕組み、あるいは調和について何でもお尋ねください。</p>
+<div class="bg-white/10 backdrop-blur-md rounded-md p-3 flex items-center justify-between border border-white/5">
+<span class="text-[11px] opacity-70">キングダムの書物を読み込んでいます...</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Recent Activity -->
+<div class="col-span-2 bento-card bg-surface-container-low rounded-lg p-6 space-y-4">
+<div class="flex justify-between items-center">
+<h3 class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">最近のコメント</h3>
+<button class="text-[10px] text-primary font-bold uppercase tracking-widest hover:underline">過去のすべてのやり取り</button>
+</div>
+<div class="space-y-4">
+<div class="flex gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex-shrink-0">
+<img alt="Avatar" class="w-full h-full rounded-full" data-alt="Soft ethereal avatar icon of a person's profile in muted watercolor tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9gBo2S3pedRWm-QE6BV4B_4b2L2SAdCqGMay6ydMAAuKLpuYMARjW_b8a607q5s_t0PTXjbK2hCW5CpdK3Y4wL_--tHNpf-6bVjN_Qbm82S7USEHVxsm1j9A1gzMul1jiv3f3_nmtsJF8T_amvtuabxI-hAo5jLPhJXeLCxyXJj2kFwh6hxL_0njSqdDPWPYNIM5KoBT58kl2DFGEL1lIlH6-cWeS7gCdu2WIJtH8mod2nGAh4ADDG3fgwQBQS1LyN-Y2bch_DACE"/>
+</div>
+<div class="text-sm">
+<p class="font-medium text-on-surface">Akira S.</p>
+<p class="text-on-surface-variant text-xs">今日の瞑想セッションでの気づきは本当に素晴らしかったです...</p>
+</div>
+</div>
+<div class="flex gap-3">
+<div class="w-8 h-8 rounded-full bg-tertiary-container flex-shrink-0">
+<img alt="Avatar" class="w-full h-full rounded-full" data-alt="Minimalist avatar silhouette in serene pastel colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsigMWSHy_oC59RwfJEJ_nePcQ8pHaJCqpnK7BmGu9RI5GXLnd8d_4hfTI99Ba9s-oWAVMQswHXeHTV58MCPnujmA5RjETwWacGfcV7WZoGoeBqgoLCmDPcOCG14wyyRdOCPrRirTgeYrSnFFWPmXvZFQnprZGXh6CUEj2GmX969K3TMgJ8bJ6K8E9s3KrnOvba6tjGDByAJGOc1vww4t4sWKPtE1EVcFuKbxLALqJYCelyLi2KBVBoukLn7W3BHZPEnRX5H4s6H39"/>
+</div>
+<div class="text-sm">
+<p class="font-medium text-on-surface">Mio K.</p>
+<p class="text-on-surface-variant text-xs">新しいマーケットプレイスの仕組みについて、同意します。</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Marketplace List -->
+<div class="col-span-2 bento-card bg-surface-container-high rounded-lg p-6 space-y-4">
+<h3 class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">最近のマーケットプレイス</h3>
+<div class="grid grid-cols-2 gap-3">
+<div class="aspect-square rounded-md overflow-hidden bg-surface relative group">
+<img alt="Item" class="w-full h-full object-cover" data-alt="Macro photo of a clear healing crystal with rainbows refracting through it, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVj5ejearYRAc7qS7KrOcEEDOIL-iclb45V1H_5xyK36aBlSYcC15noequVp3B9kHmLS_faNIcsm2TFUirNA5PQXDrgCx21roep8vJrj2yWIYP8uVxNEakM5XWMmWxpkbhq5Uv3yBeSF8zuJReE2Xu4554WCs3UIr3bRFC4w0s808W4QdNWc0SMs0L3pczb9gv672F-iTkV9CL4m0Bsi-QaMrQ9dfekWl7c4DjGjnEb5taxnrVxhzbzuNqirjFLwPA3nLvMleUYNlf"/>
+<div class="absolute bottom-0 inset-x-0 p-2 bg-gradient-to-t from-black/50 to-transparent">
+<p class="text-[10px] text-white font-medium">ヒーリングクリスタル</p>
+</div>
+</div>
+<div class="aspect-square rounded-md overflow-hidden bg-surface relative group">
+<img alt="Item" class="w-full h-full object-cover" data-alt="Artisanal loose leaf tea blend in a minimalist ceramic bowl on a wooden surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT9ZWtRKYQbDf4AwqTVNd4ZPYodTRbmKDcEx0hJ0ef9sqqZSKEt5ZKyeFyPeMPRFSf9Q-oVEoevmNbgsGDhqLZZS6MGWM7UGP4xFkLD1H1PklweUl5SPjwkI7g_GvxJ1h1vwSVR1LRDMouvsvAn8XntCKhO30atnopMQV0LMtPL0topQIS_2g8FFN0n-C_qitm_cpJ8E8Ml7bBATMgG09qn4XaYiovVjaZLfG8oEno7XzNBVTl-rFs5Pc65suy6iE6885MZcF-elpP"/>
+<div class="absolute bottom-0 inset-x-0 p-2 bg-gradient-to-t from-black/50 to-transparent">
+<p class="text-[10px] text-white font-medium">特製ハーブティー</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Referrals (Refer a Friend) -->
+<div class="col-span-2 bento-card bg-secondary-container/50 border border-outline-variant/20 rounded-lg p-6 flex flex-col items-center text-center space-y-3">
+<span class="material-symbols-outlined text-4xl text-primary">diversity_3</span>
+<div>
+<h3 class="text-sm font-headline font-bold text-on-secondary-container">友達を招待する (Refer a Friend)</h3>
+<p class="text-xs text-on-secondary-container opacity-80 mt-1">あなたの王国に、新しい仲間を迎え入れましょう。</p>
+</div>
+<button class="bg-primary text-on-primary rounded-full px-8 py-2 text-xs font-bold tracking-widest uppercase transition-all hover:scale-105 active:scale-95 shadow-sm">
+                    Invite Now
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex justify-around items-center space-x-2 bg-[#faf9f6]/60 backdrop-blur-[20px] w-[90%] max-w-md rounded-[3rem] px-6 py-3 shadow-[0_8px_48px_rgba(26,28,26,0.06)]">
+<!-- Active Item: Sanctuary -->
+<a class="flex flex-col items-center justify-center bg-[#705b3e] text-[#faf9f6] rounded-full px-5 py-2 scale-105 transition-all duration-400" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-0.5">Sanctuary</span>
+</a>
+<!-- Inactive Item: Insights -->
+<a class="flex flex-col items-center justify-center text-[#4d463c] opacity-60 hover:scale-110 transition-transform duration-500 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[20px]">insights</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-0.5">Insights</span>
+</a>
+<!-- Inactive Item: Community -->
+<a class="flex flex-col items-center justify-center text-[#4d463c] opacity-60 hover:scale-110 transition-transform duration-500 ease-in-out" href="#">
+<span class="material-symbols-outlined text-[20px]">groups</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-0.5">Community</span>
+</a>
+</nav>
+</body></html>

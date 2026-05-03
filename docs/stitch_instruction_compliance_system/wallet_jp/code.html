@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#7f766b",
+                    "outline-variant": "#d0c5b8",
+                    "on-primary-fixed": "#271903",
+                    "surface-bright": "#faf9f6",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#535f72",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "tertiary-container": "#b2bed4",
+                    "secondary-fixed": "#f0e0ce",
+                    "surface-container-highest": "#e3e2e0",
+                    "secondary": "#685d4f",
+                    "on-tertiary-container": "#414d5f",
+                    "tertiary-fixed-dim": "#bbc7dd",
+                    "on-secondary-fixed-variant": "#4f4538",
+                    "on-tertiary-fixed": "#101c2c",
+                    "surface-variant": "#e3e2e0",
+                    "on-secondary-container": "#6e6354",
+                    "surface-container-low": "#f4f3f1",
+                    "tertiary-fixed": "#d7e3fa",
+                    "inverse-primary": "#dec29f",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2f312f",
+                    "secondary-fixed-dim": "#d3c4b3",
+                    "on-surface-variant": "#4d463c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#5c492d",
+                    "surface": "#faf9f6",
+                    "inverse-on-surface": "#f2f1ee",
+                    "background": "#faf9f6",
+                    "primary-fixed-dim": "#dec29f",
+                    "primary-fixed": "#fbdeb9",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary": "#705b3e",
+                    "surface-container-high": "#e9e8e5",
+                    "on-background": "#1a1c1a",
+                    "primary-container": "#d4b996",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#efeeeb",
+                    "on-primary-fixed-variant": "#564428",
+                    "secondary-container": "#f0e0ce",
+                    "on-surface": "#1a1c1a",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#705b3e",
+                    "surface-dim": "#dbdad7",
+                    "on-secondary-fixed": "#221a0f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(250, 249, 246, 0.7);
+            backdrop-filter: blur(24px);
+        }
+        .metallic-glow {
+            background: linear-gradient(135deg, #705b3e 0%, #d4b996 100%);
+            box-shadow: 0 8px 32px -4px rgba(112, 91, 62, 0.15);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased min-h-screen">
+<!-- Top Navigation Shell -->
+<header class="bg-[#faf9f6]/70 dark:bg-[#1a1c1a]/70 backdrop-blur-[24px] flex justify-between items-center px-8 py-4 w-full sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A serene digital portrait of a person representing a spiritual avatar, soft natural lighting, ethereal aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVjebfRRGhkYcmVWBhWA_CLkKUWF9_ySmzJzRtUW-aBDguvfuNVLchf4nWPhn7EE58VvrlVj4azN0YpLBLWC49Sz70tZqa83bOnXkYdepuf6GcqP715tTfKVzIZrR-jHlbeARf1UQshpajZ84b59wfJE4LHqrHEi2odbBXXnxd9PmkAt-AhwgIJpGpmCgqH7udMUpttAlUTcetmSgy0WrexwDPCkWaogSKgWCkkEba3cuByfCz_t_Dj7EhjjgNHZN6-qqCHn71O8Ik"/>
+</div>
+<h1 class="text-xl font-bold tracking-tighter text-[#705b3e] dark:text-[#d4b996] font-headline">Oneness Kingdom</h1>
+</div>
+<div class="flex items-center gap-6">
+<span class="text-[#705b3e] dark:text-[#d4b996] font-semibold font-headline">Wallet &amp; Trade</span>
+<button class="hover:scale-[1.02] transition-transform duration-400 ease-in-out text-[#4d463c] dark:text-[#a09a90]">
+<span class="material-symbols-outlined" data-icon="settings_heart">settings_heart</span>
+</button>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-6 pt-12 pb-32">
+<!-- Hero Balance Section -->
+<section class="mb-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+<div class="lg:col-span-7">
+<p class="text-on-surface-variant font-label tracking-widest text-xs mb-4">Current Balance (WNP)</p>
+<h2 class="text-6xl md:text-8xl font-extrabold font-headline tracking-tighter text-primary flex items-baseline gap-4">
+                        1,280.00 <span class="text-2xl font-semibold tracking-normal text-primary-container">WNP</span>
+</h2>
+<div class="mt-8 flex flex-wrap gap-4">
+<button class="metallic-glow px-8 py-4 rounded-xl text-on-primary font-semibold flex items-center gap-3 hover:scale-[1.02] transition-all">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span>Buy WNP</span>
+</button>
+<button class="bg-surface-container-lowest px-8 py-4 rounded-xl text-primary font-semibold flex items-center gap-3 hover:scale-[1.02] border border-outline-variant/20 transition-all">
+<span class="material-symbols-outlined" data-icon="swap_horiz">swap_horiz</span>
+<span>Trade</span>
+</button>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="bg-surface-container-low p-8 rounded-lg">
+<h3 class="text-sm font-semibold mb-6 text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="account_balance">account_balance</span>
+                            Asset Overview
+                        </h3>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Japanese Yen (JPY)</span>
+<span class="font-medium">¥45,000</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">JPYC Stablecoin</span>
+<span class="font-medium">82,500.00</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">TEC Token</span>
+<span class="font-medium">450.25</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Layout for Stats and Features -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+<div class="md:col-span-2 bg-surface-container-low rounded-lg p-8 relative overflow-hidden h-64">
+<div class="relative z-10">
+<h4 class="font-headline text-xl font-bold mb-2">Security Shield</h4>
+<p class="text-on-surface-variant text-sm max-w-xs">Your assets are protected by Kingdom's multi-sig biometric verification.</p>
+</div>
+<div class="absolute right-[-20px] bottom-[-20px] opacity-10 rotate-12">
+<span class="material-symbols-outlined text-[160px]" data-icon="verified_user">verified_user</span>
+</div>
+</div>
+<div class="bg-primary text-on-primary rounded-lg p-8 flex flex-col justify-between h-64">
+<span class="material-symbols-outlined text-4xl" data-icon="auto_graph">auto_graph</span>
+<div>
+<p class="text-primary-container text-xs font-label mb-1">Weekly Earnings</p>
+<p class="text-2xl font-bold font-headline">+12.5% Growth</p>
+</div>
+</div>
+</div>
+<!-- Transaction History -->
+<section>
+<div class="flex justify-between items-end mb-8">
+<h3 class="text-2xl font-bold font-headline tracking-tight text-primary">Transaction History</h3>
+<button class="text-sm font-medium text-on-surface-variant hover:text-primary flex items-center gap-1">
+                    See All <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-low text-on-surface-variant text-xs uppercase tracking-widest font-label">
+<tr>
+<th class="px-8 py-4 font-medium">Type</th>
+<th class="px-8 py-4 font-medium">Details</th>
+<th class="px-8 py-4 font-medium text-right">Amount</th>
+<th class="px-8 py-4 font-medium text-right">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</div>
+<span class="font-medium">Market Purchase</span>
+</div>
+</td>
+<td class="px-8 py-6 text-on-surface-variant text-sm">Zen Meditation Cushion (TEC)</td>
+<td class="px-8 py-6 text-right font-semibold text-error">− 12.00 TEC</td>
+<td class="px-8 py-6 text-right">
+<span class="bg-[#fde8e8] text-[#9b1c1c] text-xs px-3 py-1 rounded-full">Completed</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="volunteer_activism">volunteer_activism</span>
+</div>
+<span class="font-medium">Contribution Reward</span>
+</div>
+</td>
+<td class="px-8 py-6 text-on-surface-variant text-sm">Community Hub Hosting</td>
+<td class="px-8 py-6 text-right font-semibold text-primary">+ 45.00 WNP</td>
+<td class="px-8 py-6 text-right">
+<span class="bg-[#def7ec] text-[#03543f] text-xs px-3 py-1 rounded-full">Earned</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="currency_exchange">currency_exchange</span>
+</div>
+<span class="font-medium">Currency Swap</span>
+</div>
+</td>
+<td class="px-8 py-6 text-on-surface-variant text-sm">JPY → JPYC</td>
+<td class="px-8 py-6 text-right font-semibold">10,000 JPYC</td>
+<td class="px-8 py-6 text-right">
+<span class="bg-surface-container-high text-on-surface-variant text-xs px-3 py-1 rounded-full">Swapped</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar Shell -->
+<nav class="fixed bottom-8 left-0 right-0 mx-auto flex justify-around items-center z-50 bg-[#faf9f6]/60 dark:bg-[#1a1c1a]/60 backdrop-blur-[20px] w-[92%] max-w-lg rounded-[3rem] px-6 py-3 shadow-[0_48px_48px_rgba(26,28,26,0.04)]">
+<a class="flex flex-col items-center justify-center text-[#4d463c] dark:text-[#a09a90] opacity-70 hover:opacity-100 scale-105 transition-all cubic-bezier(0.4, 0, 0.2, 1) ease-in-out hover:scale-110" href="#">
+<span class="material-symbols-outlined" data-icon="diversity_1">diversity_1</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Connections</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d463c] dark:text-[#a09a90] opacity-70 hover:opacity-100 scale-105 transition-all cubic-bezier(0.4, 0, 0.2, 1) ease-in-out hover:scale-110" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Hub</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d463c] dark:text-[#a09a90] opacity-70 hover:opacity-100 scale-105 transition-all cubic-bezier(0.4, 0, 0.2, 1) ease-in-out hover:scale-110" href="#">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Market</span>
+</a>
+<!-- Wallet is Active -->
+<a class="flex flex-col items-center justify-center bg-[#705b3e] dark:bg-[#d4b996] text-white dark:text-[#1a1c1a] rounded-full w-12 h-12 transition-all duration-500 hover:scale-110" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d463c] dark:text-[#a09a90] opacity-70 hover:opacity-100 scale-105 transition-all cubic-bezier(0.4, 0, 0.2, 1) ease-in-out hover:scale-110" href="#">
+<span class="material-symbols-outlined" data-icon="spa">spa</span>
+<span class="font-['Inter'] text-xs font-medium tracking-wide">Tasks</span>
+</a>
+</nav>
+</body></html>
